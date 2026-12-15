@@ -1,4 +1,4 @@
-et som = 0;
+let som = 0;
 let i = 1;
 
 while (i <= 100) {

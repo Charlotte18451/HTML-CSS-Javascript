@@ -1,4 +1,3 @@
-
 let geheimGetal = Math.floor(Math.random() * 100) + 1;
 let gok = 0;
 let pogingen = 0;
@@ -15,4 +14,3 @@ while (gok !== geheimGetal) {
         alert(`Gefeliciteerd! Je had ${pogingen} pogingen nodig.`);
     }
 }
-

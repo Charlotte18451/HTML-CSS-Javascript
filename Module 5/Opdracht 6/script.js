@@ -1,4 +1,3 @@
-
 let wachtwoord;
 
 do {
@@ -11,4 +10,3 @@ do {
 } while (wachtwoord !== "javascript123");
 
 alert("✅ Correct! Toegang verleend.");
-
