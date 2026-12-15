@@ -4,4 +4,4 @@ if (score > 50) {
     console.log("Geslaagd!");
 } else {
     console.log("Gezakt.");
-    }
+}
